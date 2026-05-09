@@ -1,4 +1,4 @@
-# Page.jsx
+# top tips 151
 export default function TopTips151PremiumWebsite() { return ( <div className="min-h-screen bg-black text-white font-sans overflow-hidden"> <nav className="flex items-center justify-between px-6 md:px-16 py-5 border-b border-gray-800 bg-black sticky top-0 z-50"> <div className="text-3xl font-bold text-yellow-400"> TOP TIPS <span className="text-white">151</span> </div>
 
 <ul className="hidden md:flex gap-8 text-gray-300 font-medium">
